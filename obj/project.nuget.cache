@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "C6wA7RLEI/k=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\CSUG\\Downloads\\module-4-main\\module-4-main\\TmsApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\CSUG\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.8\\microsoft.aspnetcore.openapi.10.0.8.nupkg.sha512",
+    "C:\\Users\\CSUG\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\CSUG\\.nuget\\packages\\scalar.aspnetcore\\2.14.14\\scalar.aspnetcore.2.14.14.nupkg.sha512"
+  ],
+  "logs": []
+}
